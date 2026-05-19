@@ -14,11 +14,11 @@ MHR-http ابزاری قدرتمند و به‌روز برای دور زدن م�
 ### ⚠️ نکات مهم قبل از استفاده:
 - **آنتی‌ویروس خود را خاموش کنید** تا فایل‌ها را بعد از دانلود حذف نکند.
 - هنگام اضافه کردن Google Script بسیار دقیق باشید. حتی یک فاصله (space) اضافی می‌تواند باعث شود اسکریپت اجرا نشود.
-MHR-http ابزاری قدرتمند مبتنی بر Google Script برای برقراری اتصال امن و پایدار به اینترنت آزاد می‌باشد.
+- MHR-http ابزاری قدرتمند مبتنی بر Google Script برای برقراری اتصال امن و پایدار به اینترنت آزاد می‌باشد.
 روش اجرا:
 
-pip install -r requirements.txt
-python main.py (http://main.py/)
+- pip install -r requirements.txt
+- python main.py 
 ### 📥 لینک‌ها:
 - **کانال تلگرام**: [https://t.me/nooromit](https://t.me/nooromit)
 - **سایت**: [nooromit.ir](https://nooromit.ir)
